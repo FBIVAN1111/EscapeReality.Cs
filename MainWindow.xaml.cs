@@ -20,6 +20,7 @@ public partial class MainWindow : Window
     private CancellationTokenSource? _cts;
     private HwndSource? _hwndSource;
     private AutonomyConfig _autonomy = new();
+    private System.Windows.Threading.DispatcherTimer? _liveTimer;
 
     private string[] _models = [];
     private Capture.Display[] _screens = [];
@@ -84,6 +85,9 @@ public partial class MainWindow : Window
         WebView.CoreWebView2.WebMessageReceived += OnWebMessageReceived;
         WebView.Source = new Uri("https://app.local/index.html");
 
+        _liveTimer = new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromMilliseconds(200) };
+        _liveTimer.Tick += (_, _) => { try { var d = Capture.Displays().FirstOrDefault(); if (d == null) return; var (png, _, _, _, _) = Capture.ScreenPng(d, 640); Emit("live", Convert.ToBase64String(png)); } catch { } };
+        _liveTimer.Start();
         // The renderer requests configuration after installing its bridge listener.
     }
 

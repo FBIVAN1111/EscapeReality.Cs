@@ -248,6 +248,7 @@ function event(turn,channel,v){
   break
  }
  case 'artifact':artifact(turn,v);break
+ case 'live':{const l=$('live');if(l){l.src='data:image/png;base64,'+v;$('liveView').hidden=false;}break}
  case 'error':settle(turn);failure(turn,v);break
  case 'note':box.append(make('div','message',v));break
  }

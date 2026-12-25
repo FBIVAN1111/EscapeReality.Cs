@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en"><head><link rel="icon" href="horizon.svg">
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,7 +14,7 @@
 <div id="machine"><div id="system"><i></i>Local Ollama<span id="gpu"></span></div><div class="meter"><div id="usage"></div></div><div id="memory"><span>GPU memory</span><span id="vram">VRAM —</span></div></div>
 </aside>
 <main>
-<header><button id="toggleRail" title="Toggle sidebar" aria-label="Toggle sidebar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM9 5v14"/></svg></button><strong id="title">New run</strong><span id="state" role="status">Connecting</span><button id="settings" aria-label="Settings"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M7 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0m6 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/></svg>Settings</button></header>
+<header><button id="toggleRail" title="Toggle sidebar" aria-label="Toggle sidebar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM9 5v14"/></svg></button><strong id="title">New run</strong><span id="state" role="status">Connecting</span><button id="settings" aria-label="Settings"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M7 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0m6 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0"/></svg>Settings</button></header><div id="liveView" hidden><img id="live" alt="Live desktop"></div>
 <section id="scroll" tabindex="0"><div id="feed"></div></section>
 <div id="dock">
 <button id="latest" hidden>↓ Jump to latest</button>
@@ -39,14 +39,14 @@
 <div id="hint">Enter to send · Shift + Enter for a new line · Ctrl + Alt + Esc to stop</div>
 </div>
 </main>
-<aside id="art" hidden><header><strong>Step preview</strong><button id="close" aria-label="Close artifacts">×</button></header>
+<aside id="art" hidden><header><strong>Step preview</strong><button id="close" aria-label="Close artifacts">×</button></header><div id="liveView" hidden><img id="live" alt="Live desktop"></div>
 <div class="artbody"><h3 id="stepName"></h3>
 <button id="zoom" title="Open full resolution"><img id="shot" alt="Selected desktop capture"><i id="marker" hidden></i></button>
 <div class="meta"><span id="dimensions"></span><span id="coords"></span></div>
 <div id="compare" hidden><button id="before">Previous</button><button id="after">Selected</button></div>
 <pre id="payload"></pre><p id="imageStatus"></p></div>
 </aside>
-<dialog id="prefs"><form method="dialog"><header><strong>Run settings</strong><button aria-label="Close settings">×</button></header>
+<dialog id="prefs"><form method="dialog"><header><strong>Run settings</strong><button aria-label="Close settings">×</button></header><div id="liveView" hidden><img id="live" alt="Live desktop"></div>
 <div class="fields">
 <label>Model<select id="model"></select></label>
 <label>Display<select id="screen"></select></label>
