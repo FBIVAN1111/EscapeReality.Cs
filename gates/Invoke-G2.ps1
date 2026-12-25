@@ -72,6 +72,7 @@ foreach($id in $sel){
   & $f
   if($LASTEXITCODE){if($stub){$hardFail+=$id}else{$hardFail+=$id}}else{$ok+=$id}
 }
+if(-not $explicit){ $cov = $ok.Count }
 "ok=$($ok.Count) fail=$($hardFail.Count) skipped=$($skip.Count) missing=$($miss.Count)"
 "coverage=$cov/$tot floor=$($cfg.floor)"
 $hardFail|ForEach-Object{"  FAIL $_"}
