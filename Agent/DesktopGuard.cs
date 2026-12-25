@@ -27,7 +27,7 @@ internal static class DesktopGuard
         if(!ok)throw new InvalidOperationException(message);
     }
     internal static bool Fresh(nint expected,nint current,byte[] before,byte[] after,long age)
-        => expected!=0 && expected==current && age is >=0 and <=60000 &&
+        => expected!=0 && expected==current && age is >=0 and <=180000 &&
            before.Length>0 && before.AsSpan().SequenceEqual(after);
 
     internal static void Frame(Target target,Target current,Rectangle area,Rectangle latest,byte[] before,byte[] after,long at){

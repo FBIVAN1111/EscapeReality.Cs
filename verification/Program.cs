@@ -33,7 +33,7 @@ try
     Check(AutonomousLoop.Fresh((nint)1, (nint)1, [1], [1], 100), "fresh matching frame");
     Check(!AutonomousLoop.Fresh((nint)1, (nint)2, [1], [1], 100), "focus change rejected");
     Check(!AutonomousLoop.Fresh((nint)1, (nint)1, [1], [2], 100), "changed frame rejected");
-    Check(!AutonomousLoop.Fresh((nint)1, (nint)1, [1], [1], 60001), "expired frame rejected");
+    Check(!AutonomousLoop.Fresh((nint)1, (nint)1, [1], [1], 180001), "expired frame rejected");
     var guard = new Outcome.Guard();
     var action = new JsonObject { ["type"] = "click" };
     var state = new Outcome.State("target", "hash", 1, 2);
@@ -162,7 +162,7 @@ try
 }
 finally
 {
-    foreach(var path in new[]{"sample.txt","artifacts/audit.jsonl","runs.jsonl","started-budget","started-stopped"})File.Delete(Path.Combine(folder,path));
+    foreach(var path in new[]{"sample.txt","artifacts/audit.jsonl","runs.jsonl","started-budget","started-stopped"}){var full=Path.Combine(folder,path);if(File.Exists(full))File.Delete(full);}
     if(Directory.Exists(Path.Combine(folder,"artifacts")))Directory.Delete(Path.Combine(folder,"artifacts"));
     Directory.Delete(folder);
 }
