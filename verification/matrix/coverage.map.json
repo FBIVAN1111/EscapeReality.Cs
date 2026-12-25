@@ -1,5 +1,5 @@
 {
-  "generated": "20261224-235610",
+  "generated": "20261225-000011",
   "rows": [
     {
       "id": "EV-002",
@@ -64,25 +64,25 @@
     {
       "id": "EV-027",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "partial"
     },
     {
       "id": "EV-029",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "partial"
     },
     {
       "id": "EV-030",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "partial"
     },
     {
       "id": "EV-039",
       "gate": "G6",
-      "status": "stub",
+      "status": "wired",
       "class": "partial"
     },
     {
