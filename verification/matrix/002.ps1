@@ -9,10 +9,7 @@ if ($policy -notmatch 'if \(tier == AutonomyTier\.Shell && !PermissiveShell\)' -
 if ($cfg -notmatch 'DefaultAllowlist') {
   Write-Host 'FAIL EV-002: AutonomyConfig.cs missing DefaultAllowlist' -ForegroundColor Red; exit 1
 }
-$out = & dotnet run --project (Join-Path $root 'verification\Verification.csproj') -c Release -f net10.0-windows10.0.19041.0 --no-build 2>&1 | Out-String
-if ($LASTEXITCODE -ne 0) { Write-Host 'FAIL EV-002: harness exited nonzero' -ForegroundColor Red; exit 1 }
-if ($out -notmatch '(?m)^PASS startup and run policy checks\r?$') {
-  Write-Host 'FAIL EV-002: policy SelfTest assertion missing' -ForegroundColor Red; exit 1
-}
+. (Join-Path $PSScriptRoot '_harness.ps1')
+Invoke-Harness -Expect 'startup and run policy checks'
 Write-Host 'PASS EV-002: shell allowlist gate wired and verified' -ForegroundColor Green
 exit 0

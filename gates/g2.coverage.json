@@ -1,9 +1,9 @@
 {
   "updated": "20261224-211421",
-  "floor": 14,
   "target": 40,
   "exit_code_based": true,
   "harness": "C:\\Users\\boneh\\EscapeReality.Cs\\verification\\Verification.csproj",
   "note": "R-013: assert $LASTEXITCODE, never the PASS lines",
-  "tfm": "net10.0-windows10.0.19041.0"
+  "tfm": "net10.0-windows10.0.19041.0",
+  "floor": 18
 }

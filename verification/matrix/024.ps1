@@ -14,10 +14,7 @@ if ($tool -notmatch 'Keyboard\(s\.operation,\s*s\.value\)') {
 if ($guard -notmatch 'value\.Length is >0 and <=256') {
   Write-Host 'FAIL EV-024: DesktopGuard.cs missing 256-char cap' -ForegroundColor Red; exit 1
 }
-$out = & dotnet run --project (Join-Path $root 'verification\Verification.csproj') -c Release -f net10.0-windows10.0.19041.0 --no-build 2>&1 | Out-String
-if ($LASTEXITCODE -ne 0) { Write-Host 'FAIL EV-024: harness exited nonzero' -ForegroundColor Red; exit 1 }
-if ($out -notmatch '(?m)^PASS 257 characters blocked\r?$') {
-  Write-Host 'FAIL EV-024: expected 257-char rejection assertion missing' -ForegroundColor Red; exit 1
-}
+. (Join-Path $PSScriptRoot '_harness.ps1')
+Invoke-Harness -Expect '257 characters blocked'
 Write-Host 'PASS EV-024: 256-char text cap wired and verified' -ForegroundColor Green
 exit 0

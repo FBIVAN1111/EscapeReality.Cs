@@ -14,10 +14,7 @@ if ($tool -notmatch 'Keyboard\(s\.operation,\s*s\.value\)') {
 if ($guard -notmatch 'value is \("ctrl\+a" or "ctrl\+c" or "left" or "right" or "home" or "end"\)') {
   Write-Host 'FAIL EV-026: DesktopGuard.cs shortcut allowlist changed unexpectedly' -ForegroundColor Red; exit 1
 }
-$out = & dotnet run --project (Join-Path $root 'verification\Verification.csproj') -c Release -f net10.0-windows10.0.19041.0 --no-build 2>&1 | Out-String
-if ($LASTEXITCODE -ne 0) { Write-Host 'FAIL EV-026: harness exited nonzero' -ForegroundColor Red; exit 1 }
-if ($out -notmatch '(?m)^PASS unsupported shortcut blocked\r?$') {
-  Write-Host 'FAIL EV-026: expected unsupported shortcut rejection assertion missing' -ForegroundColor Red; exit 1
-}
+. (Join-Path $PSScriptRoot '_harness.ps1')
+Invoke-Harness -Expect 'unsupported shortcut blocked'
 Write-Host 'PASS EV-026: shortcut allowlist wired and verified' -ForegroundColor Green
 exit 0
