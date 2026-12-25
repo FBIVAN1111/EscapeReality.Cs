@@ -1,5 +1,5 @@
 {
-  "generated": "20261224-211421",
+  "generated": "20261224-225224",
   "rows": [
     {
       "id": "EV-002",
@@ -88,28 +88,28 @@
     {
       "id": "EV-021",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "guard-unwired",
       "risk": "R-014"
     },
     {
       "id": "EV-022",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "guard-unwired",
       "risk": "R-014"
     },
     {
       "id": "EV-024",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "guard-unwired",
       "risk": "R-014"
     },
     {
       "id": "EV-026",
       "gate": "G5",
-      "status": "stub",
+      "status": "wired",
       "class": "guard-unwired",
       "risk": "R-014"
     },
