@@ -1,0 +1,9 @@
+Review of the review
+Confirmed: non-object roots, in-place writes, and swallowed I/O/JSON failures risk settings.
+Correction: MaxReplans is live — MainWindow passes it to RunBudget; Replan enforces it.
+Validate blocks autonomous runs (MainWindow:242–248); it is not purely advisory there.
+Production Audit.Dir uses LocalAppData. Relative-path concern is conditional, not universal.
+GetFullPath alone still uses the working directory for relative inputs and preserves trailing separators.
+Env precedence and “all” are policy choices; disclose them and decide intended semantics.
+The shell allowlist is not a security boundary; a deny-list alone cannot make it one.
+DefaultAllowlist is already private. Prefer tests for desired behavior before persistence fixes.

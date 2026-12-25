@@ -1,0 +1,81 @@
+# Most Frequent API Issues
+
+[← Back to the assessment index](../../assessment.md)
+
+| API | Count | Percentage | Category |
+| :--- | :---: | :---: | :--- |
+| T:System.Drawing.Bitmap | 21 | 6.1% | Source Incompatible |
+| T:System.Drawing.Imaging.ImageFormat | 18 | 5.3% | Source Incompatible |
+| P:System.Environment.TickCount64 | 16 | 4.7% | Behavioral Change |
+| T:System.Drawing.Imaging.PixelFormat | 12 | 3.5% | Source Incompatible |
+| T:System.Windows.Forms.Screen | 12 | 3.5% | Binary Incompatible |
+| M:System.Text.Json.JsonSerializer.Deserialize''1(System.String,System.Text.Json.JsonSerializerOptions) | 11 | 3.2% | Behavioral Change |
+| T:System.Windows.Interop.HwndSource | 10 | 2.9% | Binary Incompatible |
+| M:System.Drawing.Image.Save(System.IO.Stream,System.Drawing.Imaging.ImageFormat) | 9 | 2.6% | Source Incompatible |
+| M:System.IO.MemoryStream.#ctor | 9 | 2.6% | Behavioral Change |
+| P:System.Drawing.Imaging.ImageFormat.Png | 9 | 2.6% | Source Incompatible |
+| T:System.Net.Http.HttpContent | 9 | 2.6% | Behavioral Change |
+| T:System.Windows.RoutedEventHandler | 8 | 2.3% | Binary Incompatible |
+| M:System.Text.Json.Nodes.JsonArray.#ctor(System.ReadOnlySpan{System.Text.Json.Nodes.JsonNode}) | 7 | 2.0% | Source Incompatible |
+| T:System.Text.Json.JsonDocument | 7 | 2.0% | Behavioral Change |
+| M:System.Drawing.Bitmap.#ctor(System.Drawing.Image,System.Int32,System.Int32) | 6 | 1.8% | Source Incompatible |
+| M:System.Drawing.Bitmap.#ctor(System.Int32,System.Int32,System.Drawing.Imaging.PixelFormat) | 6 | 1.8% | Source Incompatible |
+| M:System.Drawing.Graphics.FromImage(System.Drawing.Image) | 6 | 1.8% | Source Incompatible |
+| P:System.Windows.Forms.Screen.DeviceName | 6 | 1.8% | Binary Incompatible |
+| P:System.Windows.Forms.Screen.Primary | 6 | 1.8% | Binary Incompatible |
+| T:System.Drawing.CopyPixelOperation | 6 | 1.8% | Source Incompatible |
+| T:System.Drawing.Graphics | 6 | 1.8% | Source Incompatible |
+| T:System.Uri | 6 | 1.8% | Behavioral Change |
+| E:System.Windows.FrameworkElement.Loaded | 4 | 1.2% | Binary Incompatible |
+| E:System.Windows.Window.Closed | 4 | 1.2% | Binary Incompatible |
+| M:System.Environment.SetEnvironmentVariable(System.String,System.String) | 4 | 1.2% | Behavioral Change |
+| M:System.Windows.Interop.WindowInteropHelper.#ctor(System.Windows.Window) | 4 | 1.2% | Binary Incompatible |
+| M:System.Windows.Window.#ctor | 4 | 1.2% | Binary Incompatible |
+| P:System.Windows.FrameworkElement.IsLoaded | 4 | 1.2% | Binary Incompatible |
+| P:System.Windows.Interop.WindowInteropHelper.Handle | 4 | 1.2% | Binary Incompatible |
+| T:System.Windows.Interop.WindowInteropHelper | 4 | 1.2% | Binary Incompatible |
+| T:System.Windows.Threading.DispatcherPriority | 4 | 1.2% | Binary Incompatible |
+| F:System.Drawing.CopyPixelOperation.SourceCopy | 3 | 0.9% | Source Incompatible |
+| F:System.Drawing.Imaging.PixelFormat.Format24bppRgb | 3 | 0.9% | Source Incompatible |
+| F:System.Drawing.Imaging.PixelFormat.Format32bppArgb | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Bitmap.#ctor(System.Drawing.Image,System.Drawing.Size) | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Bitmap.#ctor(System.IO.Stream) | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Bitmap.#ctor(System.String) | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Bitmap.GetPixel(System.Int32,System.Int32) | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Graphics.CopyFromScreen(System.Drawing.Point,System.Drawing.Point,System.Drawing.Size,System.Drawing.CopyPixelOperation) | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Graphics.GetHdc | 3 | 0.9% | Source Incompatible |
+| M:System.Drawing.Graphics.ReleaseHdc(System.IntPtr) | 3 | 0.9% | Source Incompatible |
+| M:System.IO.MemoryStream.#ctor(System.Byte[]) | 3 | 0.9% | Behavioral Change |
+| M:System.IO.Path.Combine(System.ReadOnlySpan{System.String}) | 3 | 0.9% | Source Incompatible |
+| M:System.Math.Round(System.Double,System.Int32) | 3 | 0.9% | Behavioral Change |
+| M:System.Net.Http.HttpContent.ReadAsStreamAsync(System.Threading.CancellationToken) | 3 | 0.9% | Behavioral Change |
+| M:System.Text.Json.JsonSerializer.Deserialize''1(System.Text.Json.JsonElement,System.Text.Json.JsonSerializerOptions) | 3 | 0.9% | Behavioral Change |
+| M:System.Threading.Mutex.#ctor(System.Boolean,System.String,System.Boolean@) | 3 | 0.9% | Behavioral Change |
+| M:System.Windows.Forms.Screen.FromHandle(System.IntPtr) | 3 | 0.9% | Binary Incompatible |
+| P:System.Diagnostics.ProcessStartInfo.Environment | 3 | 0.9% | Behavioral Change |
+| P:System.Drawing.Image.Height | 3 | 0.9% | Source Incompatible |
+| P:System.Drawing.Image.Width | 3 | 0.9% | Source Incompatible |
+| P:System.Windows.Forms.Screen.AllScreens | 3 | 0.9% | Binary Incompatible |
+| P:System.Windows.Forms.Screen.Bounds | 3 | 0.9% | Binary Incompatible |
+| F:System.Windows.Threading.DispatcherPriority.Normal | 2 | 0.6% | Binary Incompatible |
+| M:System.Uri.#ctor(System.String) | 2 | 0.6% | Behavioral Change |
+| M:System.Uri.#ctor(System.String,System.UriKind) | 2 | 0.6% | Behavioral Change |
+| M:System.Windows.Interop.HwndSource.AddHook(System.Windows.Interop.HwndSourceHook) | 2 | 0.6% | Binary Incompatible |
+| M:System.Windows.Interop.HwndSource.FromHwnd(System.IntPtr) | 2 | 0.6% | Binary Incompatible |
+| M:System.Windows.Interop.HwndSource.RemoveHook(System.Windows.Interop.HwndSourceHook) | 2 | 0.6% | Binary Incompatible |
+| M:System.Windows.Threading.Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority,System.Delegate) | 2 | 0.6% | Binary Incompatible |
+| P:System.Windows.Threading.DispatcherObject.Dispatcher | 2 | 0.6% | Binary Incompatible |
+| T:System.Windows.Application | 2 | 0.6% | Binary Incompatible |
+| T:System.Windows.RoutedEventArgs | 2 | 0.6% | Binary Incompatible |
+| T:System.Windows.Threading.Dispatcher | 2 | 0.6% | Binary Incompatible |
+| T:System.Windows.Threading.DispatcherOperation | 2 | 0.6% | Binary Incompatible |
+| T:System.Windows.Window | 2 | 0.6% | Binary Incompatible |
+| M:System.Windows.Application.#ctor | 1 | 0.3% | Binary Incompatible |
+| M:System.Windows.Application.LoadComponent(System.Object,System.Uri) | 1 | 0.3% | Binary Incompatible |
+| M:System.Windows.Application.OnStartup(System.Windows.StartupEventArgs) | 1 | 0.3% | Binary Incompatible |
+| M:System.Windows.Application.Run | 1 | 0.3% | Binary Incompatible |
+| M:System.Windows.Application.Shutdown | 1 | 0.3% | Binary Incompatible |
+| P:System.Windows.Application.StartupUri | 1 | 0.3% | Binary Incompatible |
+| T:System.Windows.Markup.IComponentConnector | 1 | 0.3% | Binary Incompatible |
+| T:System.Windows.StartupEventArgs | 1 | 0.3% | Binary Incompatible |
+

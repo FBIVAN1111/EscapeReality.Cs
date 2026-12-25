@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "updatedUtc": "2026-12-23T17:26:55.1866998Z",
+  "properties": {
+    "UpgradeTargetFramework": "net11.0-windows10.0.19041"
+  },
+  "generations": {
+    "UpgradeTargetFramework": "30dfa9c8933c4f908b11121676bc60d9"
+  }
+}

@@ -1,0 +1,1619 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 33,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net11.0-windows10.0.19041",
+    "packages": [
+      {
+        "name": "FlaUI.Core",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.0.0",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FlaUI.UIA3",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.0.0",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Interop.UIAutomationClient",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.19041.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.19041.0",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.CodeCoverage",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Data.Sqlite",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.1",
+        "isCompatible": true,
+        "description": "NuGet package upgrade is recommended",
+        "versions": [
+          {
+            "version": "10.0.16",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "11.0.1"
+        }
+      },
+      {
+        "name": "Microsoft.Data.Sqlite.Core",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "10.0.16",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NET.Test.Sdk",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.ObjectModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.TestPlatform.TestHost",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "17.11.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "17.11.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Web.WebView2",
+        "totalProjectCount": 3,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.4402.50",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.4402.50",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Win32.SystemEvents",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "13.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "13.0.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SQLitePCLRaw.bundle_e_sqlite3",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.14",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SQLitePCLRaw.core",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.14",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SQLitePCLRaw.lib.e_sqlite3",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.14",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SQLitePCLRaw.provider.e_sqlite3",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.14",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.CodeDom",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Configuration.ConfigurationManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.EventLog",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.PerformanceCounter",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Drawing.Common",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.10",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.10",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Management",
+        "totalProjectCount": 4,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests",
+              "EscapeReality.Cs",
+              "EscapeReality.Cs",
+              "Verification"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.ProtectedData",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Permissions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Windows.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.3",
+        "isCompatible": false,
+        "description": "NuGet package is deprecated",
+        "versions": [
+          {
+            "version": "2.9.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.0.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.18.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.18.0",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.assert",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.extensibility.core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.extensibility.execution",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.9.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.9.3",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "xunit.runner.visualstudio",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.8.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.8.2",
+            "projects": [
+              "AutonomyConfig.Tests"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "AutonomyConfig.Tests",
+      "path": "tools\\AutonomyConfig.Tests\\AutonomyConfig.Tests.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net10.0-windows10.0.19041.0"
+      ],
+      "targetFramework": "net11.0-windows10.0.19041",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "FlaUI.Core",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core"
+            ]
+          },
+          {
+            "name": "FlaUI.UIA3",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3"
+            ]
+          },
+          {
+            "name": "Interop.UIAutomationClient",
+            "version": "10.19041.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E Interop.UIAutomationClient"
+            ]
+          },
+          {
+            "name": "Microsoft.CodeCoverage",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.CodeCoverage"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.Sqlite",
+            "version": "10.0.16",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.1",
+            "upgrade": {
+              "newVersion": "11.0.1"
+            },
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.Sqlite.Core",
+            "version": "10.0.16",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite \u003E Microsoft.Data.Sqlite.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.NET.Test.Sdk",
+            "version": "17.11.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\AutonomyConfig.Tests\\AutonomyConfig.Tests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.TestPlatform.ObjectModel",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost \u003E Microsoft.TestPlatform.ObjectModel"
+            ]
+          },
+          {
+            "name": "Microsoft.TestPlatform.TestHost",
+            "version": "17.11.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost"
+            ]
+          },
+          {
+            "name": "Microsoft.Web.WebView2",
+            "version": "1.0.4402.50",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Web.WebView2"
+            ]
+          },
+          {
+            "name": "Microsoft.Win32.SystemEvents",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Drawing.Common \u003E Microsoft.Win32.SystemEvents"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json",
+            "version": "13.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.NET.Test.Sdk \u003E Microsoft.TestPlatform.TestHost \u003E Newtonsoft.Json"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.bundle_e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.core",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite \u003E SQLitePCLRaw.core"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.lib.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.lib.e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.provider.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.provider.e_sqlite3"
+            ]
+          },
+          {
+            "name": "System.CodeDom",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Management \u003E System.CodeDom"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Diagnostics.PerformanceCounter \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.EventLog",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Diagnostics.PerformanceCounter \u003E System.Configuration.ConfigurationManager \u003E System.Diagnostics.EventLog"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.PerformanceCounter",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Diagnostics.PerformanceCounter"
+            ]
+          },
+          {
+            "name": "System.Drawing.Common",
+            "version": "8.0.10",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Drawing.Common"
+            ]
+          },
+          {
+            "name": "System.Management",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Management"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Diagnostics.PerformanceCounter \u003E System.Configuration.ConfigurationManager \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Security.Permissions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Security.Permissions"
+            ]
+          },
+          {
+            "name": "System.Windows.Extensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "EscapeReality.Cs \u003E FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Security.Permissions \u003E System.Windows.Extensions"
+            ]
+          },
+          {
+            "name": "xunit",
+            "version": "2.9.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\AutonomyConfig.Tests\\AutonomyConfig.Tests.csproj"
+              }
+            ],
+            "description": "NuGet package is deprecated",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "xunit.abstractions",
+            "version": "2.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.core \u003E xunit.abstractions"
+            ]
+          },
+          {
+            "name": "xunit.analyzers",
+            "version": "1.18.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.analyzers"
+            ]
+          },
+          {
+            "name": "xunit.assert",
+            "version": "2.9.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.assert"
+            ]
+          },
+          {
+            "name": "xunit.core",
+            "version": "2.9.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core"
+            ]
+          },
+          {
+            "name": "xunit.extensibility.core",
+            "version": "2.9.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.core"
+            ]
+          },
+          {
+            "name": "xunit.extensibility.execution",
+            "version": "2.9.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "xunit \u003E xunit.core \u003E xunit.extensibility.execution"
+            ]
+          },
+          {
+            "name": "xunit.runner.visualstudio",
+            "version": "2.8.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\AutonomyConfig.Tests\\AutonomyConfig.Tests.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          }
+        ],
+        "assemblies": [
+          {
+            "name": "Microsoft.Web.WebView2.Core",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.WinForms",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.Wpf",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          }
+        ],
+        "projectReferences": [
+          {
+            "name": "EscapeReality.Cs",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "tools\\AutonomyConfig.Tests\\AutonomyConfig.Tests.csproj"
+              }
+            ],
+            "referencedProjectPath": "EscapeReality.Cs.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "EscapeReality.Cs",
+      "path": "EscapeReality.Cs.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net10.0-windows10.0.19041.0"
+      ],
+      "targetFramework": "net11.0-windows10.0.19041",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "FlaUI.Core",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core"
+            ]
+          },
+          {
+            "name": "FlaUI.UIA3",
+            "version": "5.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Interop.UIAutomationClient",
+            "version": "10.19041.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E Interop.UIAutomationClient"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.Sqlite",
+            "version": "10.0.16",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.1",
+            "upgrade": {
+              "newVersion": "11.0.1"
+            }
+          },
+          {
+            "name": "Microsoft.Data.Sqlite.Core",
+            "version": "10.0.16",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E Microsoft.Data.Sqlite.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.Web.WebView2",
+            "version": "1.0.4402.50",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "SQLitePCLRaw.bundle_e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.core",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.core"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.lib.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.lib.e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.provider.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.provider.e_sqlite3"
+            ]
+          },
+          {
+            "name": "System.Management",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Management"
+            ]
+          }
+        ],
+        "assemblies": [
+          {
+            "name": "Microsoft.Web.WebView2.Core",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.WinForms",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.Wpf",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          }
+        ],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "EscapeReality.Cs",
+      "path": "tools\\patch\\EscapeReality.Cs.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net10.0-windows10.0.19041.0"
+      ],
+      "targetFramework": "net11.0-windows10.0.19041",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "FlaUI.Core",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core"
+            ]
+          },
+          {
+            "name": "FlaUI.UIA3",
+            "version": "5.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\patch\\EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Interop.UIAutomationClient",
+            "version": "10.19041.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E Interop.UIAutomationClient"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.Sqlite",
+            "version": "10.0.16",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\patch\\EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.1",
+            "upgrade": {
+              "newVersion": "11.0.1"
+            }
+          },
+          {
+            "name": "Microsoft.Data.Sqlite.Core",
+            "version": "10.0.16",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E Microsoft.Data.Sqlite.Core"
+            ]
+          },
+          {
+            "name": "Microsoft.Web.WebView2",
+            "version": "1.0.4402.50",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "tools\\patch\\EscapeReality.Cs.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "SQLitePCLRaw.bundle_e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.core",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.core"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.lib.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.lib.e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.provider.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.provider.e_sqlite3"
+            ]
+          },
+          {
+            "name": "System.Management",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Management"
+            ]
+          }
+        ],
+        "assemblies": [
+          {
+            "name": "Microsoft.Web.WebView2.Core",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.WinForms",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          },
+          {
+            "name": "Microsoft.Web.WebView2.Wpf",
+            "version": "",
+            "isTransitive": true,
+            "compatibility": "valid"
+          }
+        ],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "Verification",
+      "path": "verification\\Verification.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net10.0-windows10.0.19041.0"
+      ],
+      "targetFramework": "net11.0-windows10.0.19041",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "FlaUI.Core",
+            "version": "5.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core"
+            ]
+          },
+          {
+            "name": "FlaUI.UIA3",
+            "version": "5.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "verification\\Verification.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Interop.UIAutomationClient",
+            "version": "10.19041.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E Interop.UIAutomationClient"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.Sqlite",
+            "version": "10.0.16",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "verification\\Verification.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.1",
+            "upgrade": {
+              "newVersion": "11.0.1"
+            }
+          },
+          {
+            "name": "Microsoft.Data.Sqlite.Core",
+            "version": "10.0.16",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E Microsoft.Data.Sqlite.Core"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.bundle_e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.core",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.core"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.lib.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.lib.e_sqlite3"
+            ]
+          },
+          {
+            "name": "SQLitePCLRaw.provider.e_sqlite3",
+            "version": "2.1.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.Sqlite \u003E SQLitePCLRaw.bundle_e_sqlite3 \u003E SQLitePCLRaw.provider.e_sqlite3"
+            ]
+          },
+          {
+            "name": "System.Management",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "FlaUI.UIA3 \u003E FlaUI.Core \u003E System.Management"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}
