@@ -116,134 +116,134 @@
     {
       "id": "EV-001",
       "gate": "G3",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-004",
       "gate": "G3",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-007",
       "gate": "G3",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-008",
       "gate": "G3",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-009",
       "gate": "G3",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-010",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-012",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-013",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-014",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-015",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-016",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-017",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-018",
       "gate": "G4",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-020",
       "gate": "G5",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-023",
       "gate": "G5",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-025",
       "gate": "G5",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-028",
       "gate": "G5",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-033",
       "gate": "G6",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-034",
       "gate": "G6",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-035",
       "gate": "G6",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-036",
       "gate": "G6",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     },
     {
       "id": "EV-040",
       "gate": "G6",
-      "status": "stub",
-      "class": "none"
+      "status": "wired",
+      "class": "loop"
     }
   ]
 }

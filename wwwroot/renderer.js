@@ -334,7 +334,7 @@ $('mode').onchange=()=>{
 $('runAgent').onclick=()=>{
  const goal=$('goal').value.trim()
  if(!goal){$('goal').focus();return}
- start(goal,true)
+ start(goal,false)
 }
 async function start(goal,agent=false){
  if(busy||viewing||!ready||!goal.trim())return

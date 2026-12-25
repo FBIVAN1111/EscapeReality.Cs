@@ -13,6 +13,6 @@
   <ItemGroup>
     <Compile Include="$(AgentDir)\*.cs" Link="Agent\%(Filename)%(Extension)" />
     <PackageReference Include="FlaUI.UIA3" Version="5.0.0" />
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
   </ItemGroup>
 </Project>
