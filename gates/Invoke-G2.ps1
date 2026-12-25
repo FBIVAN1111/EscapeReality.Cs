@@ -28,8 +28,8 @@ function Norm([string]$x){
 if($List){
   "{0,-8} {1,-6} {2,-14} {3}" -f 'ROW','GATE','STATUS','PROBE'
   foreach($r in $map.rows){
-    $p=Join-Path $mx "$($r.id).ps1"
-    "{0,-8} {1,-6} {2,-14} {3}" -f $r.id,$r.gate,$r.status,(if(Test-Path -LiteralPath $p){'yes'}else{'-'})
+    $p=Join-Path $mx "$($r.id -replace '^EV-','').ps1"
+    "{0,-8} {1,-6} {2,-14} {3}" -f $r.id,$r.gate,$r.status,$(if(Test-Path -LiteralPath $p){'yes'}else{'-'})
   }
   "coverage=$cov/$tot floor=$($cfg.floor)"
   exit 0
@@ -63,7 +63,7 @@ if(-not $SkipHarness){
 
 "---- G2b (matrix) ----"
 foreach($id in $sel){
-  $f=Join-Path $mx "$id.ps1"
+  $f=Join-Path $mx "$($id -replace '^EV-','').ps1"
   if(-not(Test-Path -LiteralPath $f)){
     if($explicit){$hardFail+=$id}else{$miss+=$id}
     continue }
