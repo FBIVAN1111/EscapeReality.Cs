@@ -1,64 +1,64 @@
 {
-  "generated": "20261224-225224",
+  "generated": "20261224-235610",
   "rows": [
     {
       "id": "EV-002",
       "gate": "G3",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-003",
       "gate": "G3",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-005",
       "gate": "G3",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-006",
       "gate": "G3",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-011",
       "gate": "G4",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-019",
       "gate": "G5",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-031",
       "gate": "G5",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-032",
       "gate": "G5",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-037",
       "gate": "G6",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
       "id": "EV-038",
       "gate": "G6",
-      "status": "uncovered",
+      "status": "wired",
       "class": "loop"
     },
     {
