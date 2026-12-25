@@ -6,3 +6,17 @@ obj/
 *.diff
 .vs/
 build.log
+node_modules/
+.devtools/
+.git/
+.sass-cache/
+.hg/
+.idea/
+.svn/
+.cache/
+.project/
+.next/
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
